@@ -1,7 +1,7 @@
 # WSF Scheduler
-In this project, purpose is executing files in remote Amazon Instance via ssh in topological order with certain security group and private key file. Both private key and security group name are wdf for easier usage. Verbose mode is also enabled by using -v option. Also, in each time code executed, a new instance will be created and terminated. Which means files will be executed in different instances in each time. This code does not execute UNIX commands such as pwd ls
+In this project, purpose is executing files in remote Amazon Instance via ssh in topological order with certain security group and private key file. Both private key and security group name are wdf for easier usage. Verbose mode is also enabled by using -v option. Also, in each time code executed, a new instance will be created and terminated. Which means files will be executed in different instances in each time. This code does not execute UNIX commands such as pwd ls. It also does not tar files. They will be copied one by one.
 
-executable files are given in topological order in myworkflow/description.wdf file. First task is reading input file and implement topological sort algorithm. 
+Executable files/commands are given in topological order in myworkflow/description.wdf file. First task is reading input file and implement topological sort algorithm. Then we have to create Amazon Instance using boto3 in Python.
 
 
 # Card Matching Game
