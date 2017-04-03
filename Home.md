@@ -6,4 +6,4 @@ executable files are given in topological order in myworkflow/description.wdf fi
 
 # Card Matching Game
 
-In this project, simple card matching game is implemented using QT. Rule is simple: Match cards and earn score. Words are chosen from a random pool. This project is not implemented in image version. Running project on UNIX system is recommended since in MacOS X code may face some library issues.
+In this project, simple card matching game is implemented using QT. Rule is simple: Match cards and earn score. Words are chosen from a random pool. This project is not implemented in image version. Running project on UNIX system is recommended since in MacOS X code may face some library issues. Game will be played with 2 person. Also players can see previous-next game results, but players may have some issue with borderline games such as first or last game.
