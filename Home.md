@@ -1,6 +1,9 @@
 # WSF Scheduler
-In this project, purpose is executing files in remote Amazon Instance via ssh in topological order with certain security group and private key file. Both private key and security group name are wdf for easier usage.
+In this project, purpose is executing files in remote Amazon Instance via ssh in topological order with certain security group and private key file. Both private key and security group name are wdf for easier usage. Verbose mode is also enabled by using -v option. Also, in each time code executed, a new instance will be created and terminated. Which means files will be executed in different instances in each time. This code does not execute UNIX commands such as pwd ls
+
 executable files are given in topological order in myworkflow/description.wdf file. First task is reading input file and implement topological sort algorithm. 
 
 
 # Card Matching Game
+
+In this project, simple card matching game is implemented using QT. Rule is simple: Match cards and earn score. Words are chosen from a random pool. This project is not implemented in image version. Running project on UNIX system is recommended since in MacOS X code may face some library issues.
